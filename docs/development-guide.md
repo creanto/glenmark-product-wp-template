@@ -98,6 +98,8 @@ Widgety se registrují v `inc/elementor/register-widgets.php`; konkrétní imple
 
 Zvláštní logika hlavičky a expert gate rozšiřuje nastavení Elementor dokumentu. Custom element Scalable Canvas se registruje jen při dostupné podpoře Container. Widget Product Filters je v registrátoru, ale odpovídající shortcode `gln_product_filters` nyní vrací prázdný řetězec; před rozšířením nebo použitím jej považujte za nedokončený.
 
+Widget **Rozbalovací infobox** obsahuje nadpis, textové shrnutí a WYSIWYG obsah. Výchozí stav je sbalený; kliknutí nebo klávesnice přepíná obsah a ikony pro rozbalení a sbalení. Ikony se vybírají v záložce Obsah, vzhled boxu, textu a ikon v záložce Styl. Widget používá nativní HTML `details` a nepotřebuje JavaScript.
+
 Soubor `inc/elementor-json-editor.php` přidává administrační editor Elementor JSON s REST endpointy chráněnými oprávněním `manage_options`. Při práci s ním zálohujte dokument; nejde o veřejné API.
 
 ## 6. Pluginy a integrace

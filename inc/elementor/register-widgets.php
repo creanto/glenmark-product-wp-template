@@ -53,6 +53,7 @@ function glenmark_register_gln_elementor_widgets()
         $widget_dir . '/SharedTemplateWidget.php',
         $widget_dir . '/SharedInfoWidget.php',
         $widget_dir . '/CookiesPreferencesWidget.php',
+        $widget_dir . '/InfoBoxWidget.php',
     ];
 
     foreach ($widget_files as $widget_file) {
@@ -76,6 +77,7 @@ function glenmark_register_gln_elementor_widgets()
         'Glenmark_Shared_Template_Widget',
         'Glenmark_Shared_Info_Widget',
         'Glenmark_Cookies_Preferences_Widget',
+        'Glenmark_Info_Box_Widget',
     ];
 
     $widgets_manager = \Elementor\Plugin::instance()->widgets_manager;

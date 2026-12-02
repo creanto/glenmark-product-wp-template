@@ -1,0 +1,50 @@
+.gln-info-box {
+    &__toggle {
+        cursor: pointer;
+        list-style: none;
+
+        &::-webkit-details-marker {
+            display: none;
+        }
+    }
+
+    &__title {
+        margin: 0 0 0.5em;
+    }
+
+    &__summary {
+        display: block;
+        margin-bottom: 1em;
+    }
+
+    &__icon {
+        display: block;
+        text-align: center;
+        font-size: 1.25rem;
+        line-height: 1;
+    }
+
+    &__icon-inner {
+        display: inline-block;
+        line-height: 1;
+    }
+
+    &__icon svg {
+        width: 1em;
+        height: 1em;
+        fill: currentColor;
+    }
+
+    &__icon-open,
+    &[open] &__icon-closed {
+        display: none;
+    }
+
+    &[open] &__icon-open {
+        display: inline;
+    }
+
+    &__content {
+        margin-top: 1em;
+    }
+}
